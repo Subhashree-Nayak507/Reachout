@@ -1,0 +1,1682 @@
+[
+ {
+  "company": "Sarvam AI",
+  "founder": "Vivek Raghavan",
+  "checks": [
+   {
+    "address": "vivek@sarvam.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "vivek.raghavan@sarvam.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "vivekraghavan@sarvam.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "vraghavan@sarvam.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Sarvam AI",
+  "founder": "Pratyush Kumar",
+  "checks": [
+   {
+    "address": "pratyush@sarvam.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "pratyush.kumar@sarvam.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "pratyushkumar@sarvam.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "pkumar@sarvam.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Yellow.ai",
+  "founder": "Raghu Ravinutala",
+  "checks": [
+   {
+    "address": "raghu@yellow.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "raghu.ravinutala@yellow.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "raghuravinutala@yellow.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "rravinutala@yellow.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Yellow.ai",
+  "founder": "Jaya Kishore Reddy",
+  "checks": [
+   {
+    "address": "jaya@yellow.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "jaya.reddy@yellow.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "jayareddy@yellow.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "jreddy@yellow.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Yellow.ai",
+  "founder": "Rashid Khan",
+  "checks": [
+   {
+    "address": "rashid@yellow.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "rashid.khan@yellow.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "rashidkhan@yellow.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "rkhan@yellow.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Skit.ai",
+  "founder": "Sourabh Gupta",
+  "checks": [
+   {
+    "address": "sourabh@skit.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "sourabh.gupta@skit.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "sourabhgupta@skit.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "sgupta@skit.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Skit.ai",
+  "founder": "Akshay Deshraj",
+  "checks": [
+   {
+    "address": "akshay@skit.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "akshay.deshraj@skit.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "akshaydeshraj@skit.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "adeshraj@skit.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Gnani.ai",
+  "founder": "Ganesh Gopalan",
+  "checks": [
+   {
+    "address": "ganesh@gnani.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "ganesh.gopalan@gnani.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "ganeshgopalan@gnani.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "ggopalan@gnani.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Gnani.ai",
+  "founder": "Ananth Nagaraj",
+  "checks": [
+   {
+    "address": "ananth@gnani.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "ananth.nagaraj@gnani.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "ananthnagaraj@gnani.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "anagaraj@gnani.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "CoRover",
+  "founder": "Ankush Sabharwal",
+  "checks": [
+   {
+    "address": "ankush@corover.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "ankush.sabharwal@corover.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "ankushsabharwal@corover.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "asabharwal@corover.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Neysa",
+  "founder": "Sharad Sanghi",
+  "checks": [
+   {
+    "address": "sharad@neysa.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "sharad.sanghi@neysa.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "sharadsanghi@neysa.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "ssanghi@neysa.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Neysa",
+  "founder": "Anindya Das",
+  "checks": [
+   {
+    "address": "anindya@neysa.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "anindya.das@neysa.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "anindyadas@neysa.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "adas@neysa.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "TrueFoundry",
+  "founder": "Abhishek Choudhary",
+  "checks": [
+   {
+    "address": "abhishek@truefoundry.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "abhishek.choudhary@truefoundry.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "abhishekchoudhary@truefoundry.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "achoudhary@truefoundry.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "TrueFoundry",
+  "founder": "Nikunj Bajaj",
+  "checks": [
+   {
+    "address": "nikunj@truefoundry.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "nikunj.bajaj@truefoundry.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "nikunjbajaj@truefoundry.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "nbajaj@truefoundry.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "TrueFoundry",
+  "founder": "Anuraag Gutgutia",
+  "checks": [
+   {
+    "address": "anuraag@truefoundry.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "anuraag.gutgutia@truefoundry.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "anuraaggutgutia@truefoundry.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "agutgutia@truefoundry.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Atomicwork",
+  "founder": "Vijay Rayapati",
+  "checks": [
+   {
+    "address": "vijay@atomicwork.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "vijay.rayapati@atomicwork.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "vijayrayapati@atomicwork.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "vrayapati@atomicwork.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Atomicwork",
+  "founder": "Kiran Darisi",
+  "checks": [
+   {
+    "address": "kiran@atomicwork.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "kiran.darisi@atomicwork.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "kirandarisi@atomicwork.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "kdarisi@atomicwork.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "DevRev",
+  "founder": "Dheeraj Pandey",
+  "checks": [
+   {
+    "address": "dheeraj@devrev.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "dheeraj.pandey@devrev.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "dheerajpandey@devrev.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "dpandey@devrev.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "DevRev",
+  "founder": "Manoj Agarwal",
+  "checks": [
+   {
+    "address": "manoj@devrev.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "manoj.agarwal@devrev.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "manojagarwal@devrev.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "magarwal@devrev.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Haptik",
+  "founder": "Aakrit Vaish",
+  "checks": [
+   {
+    "address": "aakrit@haptik.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "aakrit.vaish@haptik.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "aakritvaish@haptik.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "avaish@haptik.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Haptik",
+  "founder": "Swapan Rajdev",
+  "checks": [
+   {
+    "address": "swapan@haptik.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "swapan.rajdev@haptik.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "swapanrajdev@haptik.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "srajdev@haptik.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Krutrim",
+  "founder": "Bhavish Aggarwal",
+  "checks": [
+   {
+    "address": "bhavish@olakrutrim.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "bhavish.aggarwal@olakrutrim.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "bhavishaggarwal@olakrutrim.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "baggarwal@olakrutrim.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Entropik",
+  "founder": "Ranjan Kumar",
+  "checks": [
+   {
+    "address": "ranjan@entropik.io",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "ranjan.kumar@entropik.io",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "ranjankumar@entropik.io",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "rkumar@entropik.io",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Pixis",
+  "founder": "Shubham Mishra",
+  "checks": [
+   {
+    "address": "shubham@pixis.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "shubham.mishra@pixis.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "shubhammishra@pixis.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "smishra@pixis.ai",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Uniphore",
+  "founder": "Umesh Sachdev",
+  "checks": [
+   {
+    "address": "umesh@uniphore.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "umesh.sachdev@uniphore.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "umeshsachdev@uniphore.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "usachdev@uniphore.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Uniphore",
+  "founder": "Ravi Saraogi",
+  "checks": [
+   {
+    "address": "ravi@uniphore.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "ravi.saraogi@uniphore.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "ravisaraogi@uniphore.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "rsaraogi@uniphore.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Gupshup",
+  "founder": "Beerud Sheth",
+  "checks": [
+   {
+    "address": "beerud@gupshup.io",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "beerud.sheth@gupshup.io",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "beerudsheth@gupshup.io",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "bsheth@gupshup.io",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Postman",
+  "founder": "Abhinav Asthana",
+  "checks": [
+   {
+    "address": "abhinav@postman.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "abhinav.asthana@postman.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "abhinavasthana@postman.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "aasthana@postman.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Postman",
+  "founder": "Ankit Sobti",
+  "checks": [
+   {
+    "address": "ankit@postman.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "ankit.sobti@postman.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "ankitsobti@postman.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "asobti@postman.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Postman",
+  "founder": "Abhijit Kane",
+  "checks": [
+   {
+    "address": "abhijit@postman.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "abhijit.kane@postman.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "abhijitkane@postman.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "akane@postman.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Hasura",
+  "founder": "Tanmai Gopal",
+  "checks": [
+   {
+    "address": "tanmai@hasura.io",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "tanmai.gopal@hasura.io",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "tanmaigopal@hasura.io",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "tgopal@hasura.io",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Hasura",
+  "founder": "Rajoshi Ghosh",
+  "checks": [
+   {
+    "address": "rajoshi@hasura.io",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "rajoshi.ghosh@hasura.io",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "rajoshighosh@hasura.io",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "rghosh@hasura.io",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "BrowserStack",
+  "founder": "Ritesh Arora",
+  "checks": [
+   {
+    "address": "ritesh@browserstack.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "ritesh.arora@browserstack.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "ritesharora@browserstack.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "rarora@browserstack.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "BrowserStack",
+  "founder": "Nakul Aggarwal",
+  "checks": [
+   {
+    "address": "nakul@browserstack.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "nakul.aggarwal@browserstack.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "nakulaggarwal@browserstack.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "naggarwal@browserstack.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Facets.cloud",
+  "founder": "Anshu Verma",
+  "checks": [
+   {
+    "address": "anshu@facets.cloud",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "anshu.verma@facets.cloud",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "anshuverma@facets.cloud",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "averma@facets.cloud",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Facets.cloud",
+  "founder": "Rohit Raveendran",
+  "checks": [
+   {
+    "address": "rohit@facets.cloud",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "rohit.raveendran@facets.cloud",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "rohitraveendran@facets.cloud",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "rraveendran@facets.cloud",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Atlan",
+  "founder": "Prukalpa Sankar",
+  "checks": [
+   {
+    "address": "prukalpa@atlan.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "prukalpa.sankar@atlan.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "prukalpasankar@atlan.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "psankar@atlan.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Atlan",
+  "founder": "Varun Banka",
+  "checks": [
+   {
+    "address": "varun@atlan.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "varun.banka@atlan.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "varunbanka@atlan.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "vbanka@atlan.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Zerodha",
+  "founder": "Kailash Nadh",
+  "checks": [
+   {
+    "address": "kailash@zerodha.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "kailash.nadh@zerodha.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "kailashnadh@zerodha.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "knadh@zerodha.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Zerodha",
+  "founder": "Nithin Kamath",
+  "checks": [
+   {
+    "address": "nithin@zerodha.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "nithin.kamath@zerodha.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "nithinkamath@zerodha.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "nkamath@zerodha.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Juspay",
+  "founder": "Vimal Kumar",
+  "checks": [
+   {
+    "address": "vimal@juspay.in",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "vimal.kumar@juspay.in",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "vimalkumar@juspay.in",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "vkumar@juspay.in",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Juspay",
+  "founder": "Sheetal Lalwani",
+  "checks": [
+   {
+    "address": "sheetal@juspay.in",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "sheetal.lalwani@juspay.in",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "sheetallalwani@juspay.in",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "slalwani@juspay.in",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Razorpay",
+  "founder": "Harshil Mathur",
+  "checks": [
+   {
+    "address": "harshil@razorpay.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "harshil.mathur@razorpay.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "harshilmathur@razorpay.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "hmathur@razorpay.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Razorpay",
+  "founder": "Shashank Kumar",
+  "checks": [
+   {
+    "address": "shashank@razorpay.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "shashank.kumar@razorpay.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "shashankkumar@razorpay.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "skumar@razorpay.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Cashfree Payments",
+  "founder": "Akash Sinha",
+  "checks": [
+   {
+    "address": "akash@cashfree.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "akash.sinha@cashfree.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "akashsinha@cashfree.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "asinha@cashfree.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Cashfree Payments",
+  "founder": "Reeju Datta",
+  "checks": [
+   {
+    "address": "reeju@cashfree.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "reeju.datta@cashfree.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "reejudatta@cashfree.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "rdatta@cashfree.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Groww",
+  "founder": "Lalit Keshre",
+  "checks": [
+   {
+    "address": "lalit@groww.in",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "lalit.keshre@groww.in",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "lalitkeshre@groww.in",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "lkeshre@groww.in",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Groww",
+  "founder": "Harsh Jain",
+  "checks": [
+   {
+    "address": "harsh@groww.in",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "harsh.jain@groww.in",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "harshjain@groww.in",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "hjain@groww.in",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Zepto",
+  "founder": "Aadit Palicha",
+  "checks": [
+   {
+    "address": "aadit@zeptonow.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "aadit.palicha@zeptonow.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "aaditpalicha@zeptonow.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "apalicha@zeptonow.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Zepto",
+  "founder": "Kaivalya Vohra",
+  "checks": [
+   {
+    "address": "kaivalya@zeptonow.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "kaivalya.vohra@zeptonow.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "kaivalyavohra@zeptonow.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "kvohra@zeptonow.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Meesho",
+  "founder": "Vidit Aatrey",
+  "checks": [
+   {
+    "address": "vidit@meesho.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "vidit.aatrey@meesho.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "viditaatrey@meesho.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "vaatrey@meesho.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Meesho",
+  "founder": "Sanjeev Barnwal",
+  "checks": [
+   {
+    "address": "sanjeev@meesho.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "sanjeev.barnwal@meesho.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "sanjeevbarnwal@meesho.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "sbarnwal@meesho.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "CRED",
+  "founder": "Kunal Shah",
+  "checks": [
+   {
+    "address": "kunal@cred.club",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "kunal.shah@cred.club",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "kunalshah@cred.club",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "kshah@cred.club",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Shipsy",
+  "founder": "Harsh Lohit",
+  "checks": [
+   {
+    "address": "harsh@shipsy.io",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "harsh.lohit@shipsy.io",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "harshlohit@shipsy.io",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "hlohit@shipsy.io",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Shipsy",
+  "founder": "Soumya Ranjan Das",
+  "checks": [
+   {
+    "address": "soumya@shipsy.io",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "soumya.das@shipsy.io",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "soumyadas@shipsy.io",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "sdas@shipsy.io",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ },
+ {
+  "company": "Chargebee",
+  "founder": "Krish Subramanian",
+  "checks": [
+   {
+    "address": "krish@chargebee.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "krish.subramanian@chargebee.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "krishsubramanian@chargebee.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   },
+   {
+    "address": "ksubramanian@chargebee.com",
+    "mx": true,
+    "smtp": "not_probed",
+    "verdict": "unchecked"
+   }
+  ]
+ }
+]

@@ -1,0 +1,1006 @@
+[
+ {
+  "name": "Sarvam AI",
+  "domain": "sarvam.ai",
+  "hq": "Bengaluru",
+  "what": "Foundation models and voice AI for Indian languages",
+  "why": "Builds LLMs and speech models for India, with a small research-heavy engineering team.",
+  "tags": [
+   "ai",
+   "llm",
+   "nlp",
+   "voice",
+   "python"
+  ],
+  "source": "https://sarvam.ai",
+  "founders": [
+   {
+    "name": "Vivek Raghavan",
+    "role": "Co-founder",
+    "background": [
+     "Earlier led the biometric architecture work behind Aadhaar",
+     "Co-founded the EkStep Foundation"
+    ],
+    "id": "sarvam-ai--vivek-raghavan"
+   },
+   {
+    "name": "Pratyush Kumar",
+    "role": "Co-founder",
+    "background": [
+     "Co-founded AI4Bharat",
+     "Earlier did research at Microsoft Research India"
+    ],
+    "id": "sarvam-ai--pratyush-kumar"
+   }
+  ],
+  "id": "sarvam-ai"
+ },
+ {
+  "name": "Yellow.ai",
+  "domain": "yellow.ai",
+  "hq": "Bengaluru",
+  "what": "Conversational and agentic AI for customer support and employee service",
+  "why": "Large production LLM and chatbot platform that grew out of an Indian startup.",
+  "tags": [
+   "ai",
+   "llm",
+   "nlp",
+   "agents",
+   "saas",
+   "python",
+   "node"
+  ],
+  "source": "https://yellow.ai",
+  "founders": [
+   {
+    "name": "Raghu Ravinutala",
+    "role": "Co-founder & CEO",
+    "background": [
+     "Started the company as Yellow Messenger in Bengaluru"
+    ],
+    "id": "yellow-ai--raghu-ravinutala"
+   },
+   {
+    "name": "Jaya Kishore Reddy",
+    "role": "Co-founder & CTO",
+    "background": [
+     "Co-founded Yellow Messenger, now Yellow.ai"
+    ],
+    "id": "yellow-ai--jaya-kishore-reddy"
+   },
+   {
+    "name": "Rashid Khan",
+    "role": "Co-founder & CPO",
+    "background": [
+     "Co-founded Yellow Messenger, now Yellow.ai"
+    ],
+    "id": "yellow-ai--rashid-khan"
+   }
+  ],
+  "id": "yellow-ai"
+ },
+ {
+  "name": "Skit.ai",
+  "domain": "skit.ai",
+  "hq": "Bengaluru",
+  "what": "Voice AI agents for collections and customer calls",
+  "why": "Voice agents in production at real call volume; started as Vernacular.ai.",
+  "tags": [
+   "ai",
+   "llm",
+   "voice",
+   "nlp",
+   "python",
+   "agents"
+  ],
+  "source": "https://skit.ai",
+  "founders": [
+   {
+    "name": "Sourabh Gupta",
+    "role": "Co-founder & CEO",
+    "background": [
+     "Co-founded Vernacular.ai, now Skit.ai"
+    ],
+    "id": "skit-ai--sourabh-gupta"
+   },
+   {
+    "name": "Akshay Deshraj",
+    "role": "Co-founder & CTO",
+    "background": [
+     "Co-founded Vernacular.ai, now Skit.ai"
+    ],
+    "id": "skit-ai--akshay-deshraj"
+   }
+  ],
+  "id": "skit-ai"
+ },
+ {
+  "name": "Gnani.ai",
+  "domain": "gnani.ai",
+  "hq": "Bengaluru",
+  "what": "Voice AI for banking, insurance and customer support in Indian languages",
+  "why": "Speech and voice-agent company building models for Indian languages.",
+  "tags": [
+   "ai",
+   "llm",
+   "voice",
+   "nlp",
+   "python",
+   "agents"
+  ],
+  "source": "https://gnani.ai",
+  "founders": [
+   {
+    "name": "Ganesh Gopalan",
+    "role": "Co-founder & CEO",
+    "background": [
+     "Co-founded Gnani.ai in Bengaluru"
+    ],
+    "id": "gnani-ai--ganesh-gopalan"
+   },
+   {
+    "name": "Ananth Nagaraj",
+    "role": "Co-founder & CTO",
+    "background": [
+     "Co-founded Gnani.ai in Bengaluru"
+    ],
+    "id": "gnani-ai--ananth-nagaraj"
+   }
+  ],
+  "id": "gnani-ai"
+ },
+ {
+  "name": "CoRover",
+  "domain": "corover.ai",
+  "hq": "Bengaluru",
+  "what": "Conversational AI platform and the BharatGPT model",
+  "why": "Builds chatbots and a India-focused GPT used by large public and private clients.",
+  "tags": [
+   "ai",
+   "llm",
+   "nlp",
+   "agents",
+   "python"
+  ],
+  "source": "https://corover.ai",
+  "founders": [
+   {
+    "name": "Ankush Sabharwal",
+    "role": "Founder & CEO",
+    "background": [
+     "Founded CoRover and leads the BharatGPT effort"
+    ],
+    "id": "corover--ankush-sabharwal"
+   }
+  ],
+  "id": "corover"
+ },
+ {
+  "name": "Neysa",
+  "domain": "neysa.ai",
+  "hq": "Mumbai",
+  "what": "GPU cloud and AI infrastructure platform",
+  "why": "Infrastructure for training and serving models, the layer under most AI products.",
+  "tags": [
+   "ai",
+   "infra",
+   "docker",
+   "python",
+   "llm"
+  ],
+  "source": "https://neysa.ai",
+  "founders": [
+   {
+    "name": "Sharad Sanghi",
+    "role": "Co-founder & CEO",
+    "background": [
+     "Earlier founded the data centre company Netmagic"
+    ],
+    "id": "neysa--sharad-sanghi"
+   },
+   {
+    "name": "Anindya Das",
+    "role": "Co-founder & CTO",
+    "background": [
+     "Co-founded Neysa"
+    ],
+    "id": "neysa--anindya-das"
+   }
+  ],
+  "id": "neysa"
+ },
+ {
+  "name": "TrueFoundry",
+  "domain": "truefoundry.com",
+  "hq": "Bengaluru",
+  "what": "Platform to deploy and run ML and LLM applications on your own cloud",
+  "why": "LLMOps tooling with a strong engineering culture; close to what a RAG engineer touches.",
+  "tags": [
+   "ai",
+   "llm",
+   "infra",
+   "docker",
+   "python",
+   "aws",
+   "developer-tools"
+  ],
+  "source": "https://truefoundry.com",
+  "founders": [
+   {
+    "name": "Abhishek Choudhary",
+    "role": "Co-founder",
+    "background": [
+     "Co-founded TrueFoundry"
+    ],
+    "id": "truefoundry--abhishek-choudhary"
+   },
+   {
+    "name": "Nikunj Bajaj",
+    "role": "Co-founder",
+    "background": [
+     "Co-founded TrueFoundry"
+    ],
+    "id": "truefoundry--nikunj-bajaj"
+   },
+   {
+    "name": "Anuraag Gutgutia",
+    "role": "Co-founder",
+    "background": [
+     "Co-founded TrueFoundry"
+    ],
+    "id": "truefoundry--anuraag-gutgutia"
+   }
+  ],
+  "id": "truefoundry"
+ },
+ {
+  "name": "Atomicwork",
+  "domain": "atomicwork.com",
+  "hq": "Bengaluru and San Francisco",
+  "what": "AI-native service management for employee support",
+  "why": "Agent-style assistant for internal IT and HR requests.",
+  "tags": [
+   "ai",
+   "llm",
+   "agents",
+   "saas",
+   "python"
+  ],
+  "source": "https://atomicwork.com",
+  "founders": [
+   {
+    "name": "Vijay Rayapati",
+    "role": "Co-founder & CEO",
+    "background": [
+     "Earlier founded Minjar, which was acquired by Nutanix"
+    ],
+    "id": "atomicwork--vijay-rayapati"
+   },
+   {
+    "name": "Kiran Darisi",
+    "role": "Co-founder",
+    "background": [
+     "Co-founded Atomicwork"
+    ],
+    "id": "atomicwork--kiran-darisi"
+   }
+  ],
+  "id": "atomicwork"
+ },
+ {
+  "name": "DevRev",
+  "domain": "devrev.ai",
+  "hq": "Palo Alto and Bengaluru",
+  "what": "AI-native platform that connects support, product and engineering",
+  "why": "Heavy use of search and retrieval over company data, with a large engineering team in India.",
+  "tags": [
+   "ai",
+   "llm",
+   "rag",
+   "saas",
+   "developer-tools",
+   "typescript"
+  ],
+  "source": "https://devrev.ai",
+  "founders": [
+   {
+    "name": "Dheeraj Pandey",
+    "role": "Co-founder & CEO",
+    "background": [
+     "Earlier co-founded Nutanix"
+    ],
+    "id": "devrev--dheeraj-pandey"
+   },
+   {
+    "name": "Manoj Agarwal",
+    "role": "Co-founder",
+    "background": [
+     "Earlier an early engineer at Nutanix"
+    ],
+    "id": "devrev--manoj-agarwal"
+   }
+  ],
+  "id": "devrev"
+ },
+ {
+  "name": "Haptik",
+  "domain": "haptik.ai",
+  "hq": "Mumbai",
+  "what": "Conversational AI assistants for businesses",
+  "why": "One of the older Indian chatbot companies, now building LLM assistants.",
+  "tags": [
+   "ai",
+   "llm",
+   "nlp",
+   "agents",
+   "saas",
+   "python"
+  ],
+  "source": "https://haptik.ai",
+  "founders": [
+   {
+    "name": "Aakrit Vaish",
+    "role": "Co-founder",
+    "background": [
+     "Co-founded Haptik"
+    ],
+    "id": "haptik--aakrit-vaish"
+   },
+   {
+    "name": "Swapan Rajdev",
+    "role": "Co-founder",
+    "background": [
+     "Co-founded Haptik"
+    ],
+    "id": "haptik--swapan-rajdev"
+   }
+  ],
+  "id": "haptik"
+ },
+ {
+  "name": "Krutrim",
+  "domain": "olakrutrim.com",
+  "hq": "Bengaluru",
+  "what": "Indian AI models, cloud and assistants",
+  "why": "Large-scale effort on Indian-language LLMs and AI cloud.",
+  "tags": [
+   "ai",
+   "llm",
+   "nlp",
+   "infra",
+   "python"
+  ],
+  "source": "https://olakrutrim.com",
+  "founders": [
+   {
+    "name": "Bhavish Aggarwal",
+    "role": "Founder",
+    "background": [
+     "Also founded Ola"
+    ],
+    "id": "krutrim--bhavish-aggarwal"
+   }
+  ],
+  "id": "krutrim"
+ },
+ {
+  "name": "Entropik",
+  "domain": "entropik.io",
+  "hq": "Bengaluru",
+  "what": "Emotion and behaviour AI for market research and UX",
+  "why": "Applied ML product used for consumer research.",
+  "tags": [
+   "ai",
+   "saas",
+   "python",
+   "data"
+  ],
+  "source": "https://entropik.io",
+  "founders": [
+   {
+    "name": "Ranjan Kumar",
+    "role": "Founder & CEO",
+    "background": [
+     "Founded Entropik"
+    ],
+    "id": "entropik--ranjan-kumar"
+   }
+  ],
+  "id": "entropik"
+ },
+ {
+  "name": "Pixis",
+  "domain": "pixis.ai",
+  "hq": "Bengaluru and Palo Alto",
+  "what": "No-code AI models for marketing and ad optimisation",
+  "why": "ML models sold to marketing teams, with a product built by a small engineering team.",
+  "tags": [
+   "ai",
+   "saas",
+   "python",
+   "data",
+   "ecommerce"
+  ],
+  "source": "https://pixis.ai",
+  "founders": [
+   {
+    "name": "Shubham Mishra",
+    "role": "Co-founder & CEO",
+    "background": [
+     "Co-founded Pixis"
+    ],
+    "id": "pixis--shubham-mishra"
+   }
+  ],
+  "id": "pixis"
+ },
+ {
+  "name": "Uniphore",
+  "domain": "uniphore.com",
+  "hq": "Palo Alto and Chennai",
+  "what": "Conversational AI and automation for enterprises",
+  "why": "Speech and conversational AI with a big India engineering base.",
+  "tags": [
+   "ai",
+   "llm",
+   "voice",
+   "nlp",
+   "python",
+   "agents"
+  ],
+  "source": "https://uniphore.com",
+  "founders": [
+   {
+    "name": "Umesh Sachdev",
+    "role": "Co-founder & CEO",
+    "background": [
+     "Co-founded Uniphore"
+    ],
+    "id": "uniphore--umesh-sachdev"
+   },
+   {
+    "name": "Ravi Saraogi",
+    "role": "Co-founder",
+    "background": [
+     "Co-founded Uniphore"
+    ],
+    "id": "uniphore--ravi-saraogi"
+   }
+  ],
+  "id": "uniphore"
+ },
+ {
+  "name": "Gupshup",
+  "domain": "gupshup.io",
+  "hq": "Bengaluru and San Francisco",
+  "what": "Messaging and conversational engagement platform",
+  "why": "Large messaging API business with a growing AI assistant layer.",
+  "tags": [
+   "ai",
+   "api",
+   "saas",
+   "node",
+   "java"
+  ],
+  "source": "https://gupshup.io",
+  "founders": [
+   {
+    "name": "Beerud Sheth",
+    "role": "Founder & CEO",
+    "background": [
+     "Earlier founded Elance"
+    ],
+    "id": "gupshup--beerud-sheth"
+   }
+  ],
+  "id": "gupshup"
+ },
+ {
+  "name": "Postman",
+  "domain": "postman.com",
+  "hq": "Bengaluru and San Francisco",
+  "what": "API development and testing platform used by developers worldwide",
+  "why": "One of the best-known developer tools built from India; strong product and API focus.",
+  "tags": [
+   "developer-tools",
+   "api",
+   "javascript",
+   "react",
+   "node",
+   "typescript"
+  ],
+  "source": "https://postman.com",
+  "founders": [
+   {
+    "name": "Abhinav Asthana",
+    "role": "Co-founder & CEO",
+    "background": [
+     "Co-founded Postman"
+    ],
+    "id": "postman--abhinav-asthana"
+   },
+   {
+    "name": "Ankit Sobti",
+    "role": "Co-founder & CTO",
+    "background": [
+     "Co-founded Postman"
+    ],
+    "id": "postman--ankit-sobti"
+   },
+   {
+    "name": "Abhijit Kane",
+    "role": "Co-founder",
+    "background": [
+     "Co-founded Postman"
+    ],
+    "id": "postman--abhijit-kane"
+   }
+  ],
+  "id": "postman"
+ },
+ {
+  "name": "Hasura",
+  "domain": "hasura.io",
+  "hq": "Bengaluru",
+  "what": "Instant GraphQL and data APIs over databases",
+  "why": "Open-source data API engine written largely in Haskell, popular with backend teams.",
+  "tags": [
+   "developer-tools",
+   "graphql",
+   "postgresql",
+   "api",
+   "haskell",
+   "open-source"
+  ],
+  "source": "https://hasura.io",
+  "founders": [
+   {
+    "name": "Tanmai Gopal",
+    "role": "Co-founder & CEO",
+    "background": [
+     "Co-founded Hasura"
+    ],
+    "id": "hasura--tanmai-gopal"
+   },
+   {
+    "name": "Rajoshi Ghosh",
+    "role": "Co-founder",
+    "background": [
+     "Co-founded Hasura"
+    ],
+    "id": "hasura--rajoshi-ghosh"
+   }
+  ],
+  "id": "hasura"
+ },
+ {
+  "name": "BrowserStack",
+  "domain": "browserstack.com",
+  "hq": "Mumbai and San Francisco",
+  "what": "Cloud testing for web and mobile apps",
+  "why": "Profitable developer-tools company with a large Indian engineering team.",
+  "tags": [
+   "developer-tools",
+   "saas",
+   "javascript",
+   "node",
+   "aws",
+   "docker"
+  ],
+  "source": "https://browserstack.com",
+  "founders": [
+   {
+    "name": "Ritesh Arora",
+    "role": "Co-founder & CEO",
+    "background": [
+     "Co-founded BrowserStack"
+    ],
+    "id": "browserstack--ritesh-arora"
+   },
+   {
+    "name": "Nakul Aggarwal",
+    "role": "Co-founder & CTO",
+    "background": [
+     "Co-founded BrowserStack"
+    ],
+    "id": "browserstack--nakul-aggarwal"
+   }
+  ],
+  "id": "browserstack"
+ },
+ {
+  "name": "Facets.cloud",
+  "domain": "facets.cloud",
+  "hq": "Bengaluru",
+  "what": "Platform engineering and infrastructure automation for engineering teams",
+  "why": "Small platform-engineering product team solving real deployment pain.",
+  "tags": [
+   "developer-tools",
+   "infra",
+   "docker",
+   "aws",
+   "saas"
+  ],
+  "source": "https://facets.cloud",
+  "founders": [
+   {
+    "name": "Anshu Verma",
+    "role": "Co-founder & CEO",
+    "background": [
+     "Co-founded Facets.cloud"
+    ],
+    "id": "facets-cloud--anshu-verma"
+   },
+   {
+    "name": "Rohit Raveendran",
+    "role": "Co-founder & CTO",
+    "background": [
+     "Co-founded Facets.cloud"
+    ],
+    "id": "facets-cloud--rohit-raveendran"
+   }
+  ],
+  "id": "facets-cloud"
+ },
+ {
+  "name": "Atlan",
+  "domain": "atlan.com",
+  "hq": "Singapore and Bengaluru",
+  "what": "Data catalogue and governance platform for data teams",
+  "why": "Founded in India and now sold globally; a data-product company with strong design.",
+  "tags": [
+   "data",
+   "saas",
+   "developer-tools",
+   "python",
+   "typescript",
+   "react"
+  ],
+  "source": "https://atlan.com",
+  "founders": [
+   {
+    "name": "Prukalpa Sankar",
+    "role": "Co-founder",
+    "background": [
+     "Co-founded Atlan"
+    ],
+    "id": "atlan--prukalpa-sankar"
+   },
+   {
+    "name": "Varun Banka",
+    "role": "Co-founder",
+    "background": [
+     "Co-founded Atlan"
+    ],
+    "id": "atlan--varun-banka"
+   }
+  ],
+  "id": "atlan"
+ },
+ {
+  "name": "Zerodha",
+  "domain": "zerodha.com",
+  "hq": "Bengaluru",
+  "what": "India's largest stockbroker, known for a small in-house tech team and open-source work",
+  "why": "Famously engineer-led, with open-source projects such as listmonk.",
+  "tags": [
+   "fintech",
+   "open-source",
+   "python",
+   "golang",
+   "postgresql",
+   "developer-tools"
+  ],
+  "source": "https://zerodha.com",
+  "founders": [
+   {
+    "name": "Kailash Nadh",
+    "role": "CTO",
+    "background": [
+     "Created the open-source mailing list manager listmonk"
+    ],
+    "id": "zerodha--kailash-nadh"
+   },
+   {
+    "name": "Nithin Kamath",
+    "role": "Founder & CEO",
+    "background": [
+     "Founded Zerodha in 2010"
+    ],
+    "id": "zerodha--nithin-kamath"
+   }
+  ],
+  "id": "zerodha"
+ },
+ {
+  "name": "Juspay",
+  "domain": "juspay.in",
+  "hq": "Bengaluru",
+  "what": "Payments orchestration and checkout infrastructure",
+  "why": "Writes critical payments systems in Haskell, so the engineering bar is public.",
+  "tags": [
+   "fintech",
+   "payments",
+   "haskell",
+   "api",
+   "open-source"
+  ],
+  "source": "https://juspay.in",
+  "founders": [
+   {
+    "name": "Vimal Kumar",
+    "role": "Co-founder & CEO",
+    "background": [
+     "Co-founded Juspay"
+    ],
+    "id": "juspay--vimal-kumar"
+   },
+   {
+    "name": "Sheetal Lalwani",
+    "role": "Co-founder",
+    "background": [
+     "Co-founded Juspay"
+    ],
+    "id": "juspay--sheetal-lalwani"
+   }
+  ],
+  "id": "juspay"
+ },
+ {
+  "name": "Razorpay",
+  "domain": "razorpay.com",
+  "hq": "Bengaluru",
+  "what": "Payments and banking stack for Indian businesses",
+  "why": "Large-scale payments APIs with a well-known engineering culture.",
+  "tags": [
+   "fintech",
+   "payments",
+   "api",
+   "python",
+   "node",
+   "saas"
+  ],
+  "source": "https://razorpay.com",
+  "founders": [
+   {
+    "name": "Harshil Mathur",
+    "role": "Co-founder & CEO",
+    "background": [
+     "Co-founded Razorpay; studied at IIT Roorkee"
+    ],
+    "id": "razorpay--harshil-mathur"
+   },
+   {
+    "name": "Shashank Kumar",
+    "role": "Co-founder & CTO",
+    "background": [
+     "Co-founded Razorpay; studied at IIT Roorkee"
+    ],
+    "id": "razorpay--shashank-kumar"
+   }
+  ],
+  "id": "razorpay"
+ },
+ {
+  "name": "Cashfree Payments",
+  "domain": "cashfree.com",
+  "hq": "Bengaluru",
+  "what": "Payments and payouts APIs for Indian businesses",
+  "why": "API-first payments company that runs on developer-friendly products.",
+  "tags": [
+   "fintech",
+   "payments",
+   "api",
+   "node",
+   "java"
+  ],
+  "source": "https://cashfree.com",
+  "founders": [
+   {
+    "name": "Akash Sinha",
+    "role": "Co-founder & CEO",
+    "background": [
+     "Co-founded Cashfree Payments"
+    ],
+    "id": "cashfree-payments--akash-sinha"
+   },
+   {
+    "name": "Reeju Datta",
+    "role": "Co-founder",
+    "background": [
+     "Co-founded Cashfree Payments"
+    ],
+    "id": "cashfree-payments--reeju-datta"
+   }
+  ],
+  "id": "cashfree-payments"
+ },
+ {
+  "name": "Groww",
+  "domain": "groww.in",
+  "hq": "Bengaluru",
+  "what": "Investing platform for stocks and mutual funds",
+  "why": "Consumer fintech with a product-led, engineering-first reputation.",
+  "tags": [
+   "fintech",
+   "consumer",
+   "react",
+   "java",
+   "aws"
+  ],
+  "source": "https://groww.in",
+  "founders": [
+   {
+    "name": "Lalit Keshre",
+    "role": "Co-founder & CEO",
+    "background": [
+     "Earlier worked at Flipkart"
+    ],
+    "id": "groww--lalit-keshre"
+   },
+   {
+    "name": "Harsh Jain",
+    "role": "Co-founder",
+    "background": [
+     "Earlier worked at Flipkart"
+    ],
+    "id": "groww--harsh-jain"
+   }
+  ],
+  "id": "groww"
+ },
+ {
+  "name": "Zepto",
+  "domain": "zeptonow.com",
+  "hq": "Mumbai",
+  "what": "Ten-minute grocery delivery",
+  "why": "Real-time logistics and ops software at high scale.",
+  "tags": [
+   "consumer",
+   "logistics",
+   "ecommerce",
+   "python",
+   "aws"
+  ],
+  "source": "https://zeptonow.com",
+  "founders": [
+   {
+    "name": "Aadit Palicha",
+    "role": "Co-founder & CEO",
+    "background": [
+     "Left Stanford to start Zepto"
+    ],
+    "id": "zepto--aadit-palicha"
+   },
+   {
+    "name": "Kaivalya Vohra",
+    "role": "Co-founder & CTO",
+    "background": [
+     "Left Stanford to start Zepto"
+    ],
+    "id": "zepto--kaivalya-vohra"
+   }
+  ],
+  "id": "zepto"
+ },
+ {
+  "name": "Meesho",
+  "domain": "meesho.com",
+  "hq": "Bengaluru",
+  "what": "Online marketplace for small sellers and resellers",
+  "why": "Consumer commerce platform for India's next hundred million shoppers.",
+  "tags": [
+   "consumer",
+   "ecommerce",
+   "react",
+   "java",
+   "aws"
+  ],
+  "source": "https://meesho.com",
+  "founders": [
+   {
+    "name": "Vidit Aatrey",
+    "role": "Co-founder & CEO",
+    "background": [
+     "Studied at IIT Delhi"
+    ],
+    "id": "meesho--vidit-aatrey"
+   },
+   {
+    "name": "Sanjeev Barnwal",
+    "role": "Co-founder & CTO",
+    "background": [
+     "Studied at IIT Delhi"
+    ],
+    "id": "meesho--sanjeev-barnwal"
+   }
+  ],
+  "id": "meesho"
+ },
+ {
+  "name": "CRED",
+  "domain": "cred.club",
+  "hq": "Bengaluru",
+  "what": "Credit card payments and rewards app",
+  "why": "Design-heavy consumer fintech app.",
+  "tags": [
+   "fintech",
+   "consumer",
+   "payments",
+   "react",
+   "java"
+  ],
+  "source": "https://cred.club",
+  "founders": [
+   {
+    "name": "Kunal Shah",
+    "role": "Founder & CEO",
+    "background": [
+     "Earlier founded FreeCharge"
+    ],
+    "id": "cred--kunal-shah"
+   }
+  ],
+  "id": "cred"
+ },
+ {
+  "name": "Shipsy",
+  "domain": "shipsy.io",
+  "hq": "Gurugram",
+  "what": "Logistics and supply-chain software",
+  "why": "B2B logistics SaaS with optimisation and tracking problems.",
+  "tags": [
+   "logistics",
+   "saas",
+   "api",
+   "java",
+   "react"
+  ],
+  "source": "https://shipsy.io",
+  "founders": [
+   {
+    "name": "Harsh Lohit",
+    "role": "Co-founder & CEO",
+    "background": [
+     "Co-founded Shipsy"
+    ],
+    "id": "shipsy--harsh-lohit"
+   },
+   {
+    "name": "Soumya Ranjan Das",
+    "role": "Co-founder",
+    "background": [
+     "Co-founded Shipsy"
+    ],
+    "id": "shipsy--soumya-ranjan-das"
+   }
+  ],
+  "id": "shipsy"
+ },
+ {
+  "name": "Chargebee",
+  "domain": "chargebee.com",
+  "hq": "Chennai and San Francisco",
+  "what": "Subscription billing and revenue software",
+  "why": "SaaS billing company built in Chennai.",
+  "tags": [
+   "saas",
+   "fintech",
+   "api",
+   "java",
+   "react"
+  ],
+  "source": "https://chargebee.com",
+  "founders": [
+   {
+    "name": "Krish Subramanian",
+    "role": "Co-founder & CEO",
+    "background": [
+     "Co-founded Chargebee"
+    ],
+    "id": "chargebee--krish-subramanian"
+   }
+  ],
+  "id": "chargebee"
+ }
+]
