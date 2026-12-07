@@ -81,7 +81,7 @@ VERIFY_SMTP=1 python scripts/check_emails.py --limit 20
 
 The 30 startups and 56 founders in `backend/data/startups.json` are a hand-curated starting sample of Indian AI,
 developer-tool and fintech startups. Names and roles were checked against company pages and LinkedIn on 7 Dec 2026.
-It is a sample, not a complete dataset. Check a record again before using it for real outreach.
+It is a sample, not a complete dataset.
 
 ## Tests
 
