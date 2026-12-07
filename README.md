@@ -27,7 +27,7 @@ For frontend work run `npm run dev` inside `frontend/` (port 5173). It proxies `
 
 Without setup, a test send saves a `.eml` file in `backend/storage/outbox/`. To get a real test email in your inbox,
 copy `backend/.env.example` to `backend/.env` and fill in `SELF_EMAIL` and your SMTP details (a Gmail app password works).
-The recipient is always `SELF_EMAIL`. `.env` is git-ignored.
+The recipient is always `SELF_EMAIL` (set it in `.env`; it defaults to the address in `config.py`). `.env` is git-ignored.
 
 ## How it is built
 
@@ -79,9 +79,9 @@ VERIFY_SMTP=1 python scripts/check_emails.py --limit 20
 
 ## About the data
 
-The 30 startups and 56 founders in `backend/data/startups.json` are a hand-curated starting sample of Indian AI,
-developer-tool and fintech startups. Names and roles were checked against company pages and LinkedIn on 7 Dec 2026.
-It is a sample, not a complete dataset.
+The 30 startups and 56 founders in `backend/data/startups.json` are a hand-compiled starting sample from public
+sources, not a verified dataset. Check a record against the company's own website or LinkedIn before using it
+for real outreach.
 
 ## Tests
 
